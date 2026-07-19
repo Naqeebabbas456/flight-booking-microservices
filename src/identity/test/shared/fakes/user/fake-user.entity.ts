@@ -8,7 +8,7 @@ export class FakeUser {
       id: 1,
       name: faker.person.fullName(),
       role: Role.USER,
-      password: 'Admin@1234',
+      password: 'TestPassword@123',
       email: faker.internet.email(),
       passportNumber: faker.string.numeric(9),
       isEmailVerified: false,

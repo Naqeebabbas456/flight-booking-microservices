@@ -19,7 +19,7 @@ Content-Type: application/json
 
 {
   "email": "dev@dev.com",
-  "password": "Admin@12345"
+  "password": "YOUR_PASSWORD_HERE"
 }
 ###
 
@@ -31,7 +31,7 @@ accept: application/json
 Content-Type: application/json
 
 {
-  "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImlhdCI6MTcwMjQ4MTIzMSwiZXhwIjoxNzAyNDgzMDMxLCJ0eXBlIjowfQ.Y61vc0O1zvzZXivuqW9cYicCW6uC0rmNyD7Eg1C_dQc"
+  "accessToken": "YOUR_ACCESS_TOKEN_HERE"
 }
 
 ###
@@ -44,7 +44,7 @@ accept: application/json
 Content-Type: application/json
 
 {
-  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImlhdCI6MTcwMjQ4MTU2MywiZXhwIjoxNzAyNTY3OTYzLCJ0eXBlIjoxfQ.lxF4UxLG4j6Kz-aQhZplKRcnxK1W4PG840sTjClKkU0"
+  "refreshToken": "YOUR_REFRESH_TOKEN_HERE"
 }
 
 ###
@@ -58,7 +58,7 @@ authorization: Bearer {{Login.response.body.access.token}}
 
 {
   "email": "admin@admin.com",
-  "password": "Admin@12345",
+  "password": "YOUR_PASSWORD_HERE",
   "name": "John",
   "role": 0,
   "passportNumber": "12345678"
@@ -75,7 +75,7 @@ authorization: Bearer {{Login.response.body.access.token}}
 
 {
   "email": "admin@admin.com",
-  "password": "Admin@12345",
+  "password": "YOUR_PASSWORD_HERE",
   "name": "John",
   "role": 0,
   "passportNumber": "12345000"

@@ -8,7 +8,7 @@ export class FakeCreateUser {
     const createUser = new CreateUser({
       name: user?.name ?? faker.person.fullName(),
       role: user?.role ?? Role.USER,
-      password: user?.password ?? 'Admin@1234',
+      password: user?.password ?? 'TestPassword@123',
       email: user?.email ?? faker.internet.email(),
       passportNumber: user?.passportNumber ?? faker.string.numeric(9)
     });

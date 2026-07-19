@@ -6,7 +6,7 @@ export class FakeCreateUserRequestDto {
   static generate(): CreateUserRequestDto {
     const createUserRequestDto = {
       email: faker.internet.email(),
-      password: 'Admin@1234',
+      password: 'TestPassword@123',
       name: faker.person.fullName(),
       role: Role.USER,
       passportNumber: faker.string.numeric(9)

@@ -14,7 +14,7 @@ export class UserSeed implements IDataSeeder {
         new User({
           email: 'dev@dev.com',
           name: 'developer',
-          password: await encryptPassword('Admin@12345'),
+          password: await encryptPassword('REPLACE_WITH_SECURE_PASSWORD'),
           isEmailVerified: false,
           role: Role.ADMIN,
           passportNumber: '12345678'
